@@ -15,6 +15,6 @@ concurrency:
 
 jobs:
   check:
-    uses: tskovlund/.github/.github/workflows/nix-check.yml@7678dfd7c8ca2edff2baf76891a86d4fb12a91cb # main
+    uses: tskovlund/.github/.github/workflows/nix-check.yml@01a842b8996bcf6462b38628e56366dcbac2710d # main
     with:
       platforms: '["ubuntu-latest", "macos-latest"]'
